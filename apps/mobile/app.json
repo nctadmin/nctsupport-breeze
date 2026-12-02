@@ -1,21 +1,20 @@
 {
   "expo": {
-    "name": "Breeze RMM",
-    "slug": "breeze-rmm",
+    "name": "NCT RMM",
+    "slug": "nct-rmm",
     "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.breeze.rmm",
+      "bundleIdentifier": "com.nctsupport.rmm",
       "buildNumber": "8",
       "entitlements": {
         "com.apple.developer.devicecheck.appattest-environment": "production"
       },
       "associatedDomains": [
-        "webcredentials:us.2breeze.app",
-        "webcredentials:eu.2breeze.app"
+        "webcredentials:rmm.nct.support"
       ],
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
@@ -23,8 +22,8 @@
         "NSCameraUsageDescription": "Take photos of hardware, screens and cabling to attach to a ticket.",
         "NSPhotoLibraryUsageDescription": "Choose photos of hardware, screens and cabling to attach to a ticket.",
         "NSMotionUsageDescription": "Use device motion to support responsive interface animations.",
-        "NSSpeechRecognitionUsageDescription": "Use voice to ask Breeze about your fleet.",
-        "NSMicrophoneUsageDescription": "Use voice to ask Breeze about your fleet."
+        "NSSpeechRecognitionUsageDescription": "Use voice to ask NCT RMM about your fleet.",
+        "NSMicrophoneUsageDescription": "Use voice to ask NCT RMM about your fleet."
       },
       "privacyManifests": {
         "NSPrivacyTracking": false,
@@ -64,7 +63,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png",
         "backgroundColor": "#0A0A0B"
       },
-      "package": "com.breeze.rmm",
+      "package": "com.nctsupport.rmm",
       "versionCode": 1,
       "permissions": [
         "USE_BIOMETRIC",
@@ -119,8 +118,8 @@
       [
         "expo-speech-recognition",
         {
-          "microphonePermission": "Use voice to ask Breeze about your fleet.",
-          "speechRecognitionPermission": "Use voice to ask Breeze about your fleet."
+          "microphonePermission": "Use voice to ask NCT RMM about your fleet.",
+          "speechRecognitionPermission": "Use voice to ask NCT RMM about your fleet."
         }
       ],
       [
